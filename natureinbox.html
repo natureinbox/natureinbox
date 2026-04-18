@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature In Box — Custom Seed Boxes | Premium Seeds Delivered</title>
+    <meta name="description" content="Nature In Box - Premium customized seed boxes delivered to your doorstep. Vegetable, flower, herb seeds. Order via Instagram, Facebook, TikTok.">
+    <meta name="keywords" content="Nature In Box, seed boxes, custom seed boxes, vegetable seeds, flower seeds, herb seeds, organic seeds, Pakistan seeds, seed delivery, garden seeds, nature inbox">
+    <meta name="author" content="Nature In Box">
+    <meta property="og:title" content="Nature In Box — Custom Seed Boxes">
+    <meta property="og:description" content="Premium customized seed boxes delivered to your doorstep. Order now!">
+    <meta property="og:type" content="website">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Oswald:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background: #000; color: #fff; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Oswald', sans-serif; }
+        ::selection { background: #A6E93A; color: #000; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #000; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #A6E93A; }
+
+        .neon-text { color: #A6E93A; }
+        .neon-bg { background-color: #A6E93A; }
+        .gradient-text {
+            background: linear-gradient(to right, #A6E93A, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .card-glow:hover {
+            border-color: #A6E93A;
+            box-shadow: 0 0 30px rgba(166,233,58,0.08);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(166,233,58,0.2); }
+            50% { box-shadow: 0 0 40px rgba(166,233,58,0.4); }
+        }
+        .float-animation { animation: float 3s ease-in-out infinite; }
+        .pulse-glow-animation { animation: pulse-glow 2s ease-in-out infinite; }
+
+        .product-card:hover .product-image { transform: scale(1.05); }
+        .social-card:hover { transform: translateY(-6px); border-color: #A6E93A; }
+
+        .toast {
+            position: fixed; bottom: 30px; right: 30px;
+            background: #171717; border: 1px solid #A6E93A; border-radius: 16px;
+            padding: 16px 24px; display: flex; align-items: center; gap: 12px;
+            z-index: 1000; transform: translateY(150%); transition: transform 0.4s ease;
+        }
+        .toast.show { transform: translateY(0); }
+
+        .mobile-menu { transform: translateX(100%); transition: transform 0.3s ease; }
+        .mobile-menu.open { transform: translateX(0); }
+
+        .marquee-track { display: flex; animation: marquee 20s linear infinite; }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .seed-tag {
+            display: inline-block; padding: 4px 12px; border-radius: 20px;
+            background: rgba(166,233,58,0.1); border: 1px solid rgba(166,233,58,0.2);
+            color: #A6E93A; font-size: 11px; font-weight: 600;
+            text-transform: uppercase; letter-spacing: 0.05em; margin: 3px;
+        }
+
+        .logo-img {
+            height: 48px; width: auto; border-radius: 10px; object-fit: contain;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300" style="background: rgba(0,0,0,0.85); backdrop-filter: blur(12px);">
+        <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3">
+                <!-- ✅ APNI ACTUAL LOGO -->
+                <img src="https://z-cdn-media.chatglm.cn/files/56f3ccde-8aad-46f9-8c41-1836b789a7d3.jpeg?auth_key=1876505498-a0d0b3773591424087f6de59d747a01b-0-f85a0aaebd354f1b76bfc9f510443a62" alt="Nature In Box Logo" class="logo-img">
+            </a>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#home" class="text-sm font-medium tracking-wide text-neutral-400 hover:text-[#A6E93A] transition-colors">Home</a>
+                <a href="#products" class="text-sm font-medium tracking-wide text-neutral-400 hover:text-[#A6E93A] transition-colors">Products</a>
+                <a href="#how-it-works" class="text-sm font-medium tracking-wide text-neutral-400 hover:text-[#A6E93A] transition-colors">How It Works</a>
+                <a href="#about" class="text-sm font-medium tracking-wide text-neutral-400 hover:text-[#A6E93A] transition-colors">About</a>
+                <a href="#contact" class="text-sm font-medium tracking-wide text-neutral-400 hover:text-[#A6E93A] transition-colors">Contact</a>
+            </div>
+
+            <div class="hidden md:flex items-center gap-4">
+                <a href="#contact" class="neon-bg text-black px-6 py-2.5 rounded-[30px] font-semibold text-sm uppercase tracking-tight hover:bg-white transition-colors">Order Now</a>
+            </div>
+
+            <button id="menuBtn" class="md:hidden text-white">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 w-72 h-full z-50 bg-[#111] border-l border-neutral-800">
+        <div class="p-6">
+            <button id="closeMenu" class="mb-8 text-neutral-400 hover:text-white transition-colors">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div class="flex flex-col gap-6">
+                <a href="#home" class="text-lg font-medium tracking-wide text-neutral-400 hover:text-[#A6E93A] transition-colors mobile-link">Home</a>
+                <a href="#products" class="text-lg font-medium tracking-wide text-neutral-400 hover:text-[#A6E93A] transition-colors mobile-link">Products</a>
+                <a href="#how-it-works" class="text-lg font-medium tracking-wide text-neutral-400 hover:text-[#A6E93A] transition-colors mobile-link">How It Works</a>
+                <a href="#about" class="text-lg font-medium tracking-wide text-neutral-400 hover:text-[#A6E93A] transition-colors mobile-link">About</a>
+                <a href="#contact" class="text-lg font-medium tracking-wide text-neutral-400 hover:text-[#A6E93A] transition-colors mobile-link">Contact</a>
+                <a href="#contact" class="neon-bg text-black px-6 py-3 rounded-[30px] font-semibold text-sm uppercase tracking-tight text-center hover:bg-white transition-colors mt-4 mobile-link">Order Now</a>
+            </div>
+            <div class="flex gap-4 mt-10">
+                <a href="https://www.instagram.com/natureinbox_?igsh=MTNwZWN3cXBhdmJ1MQ==" target="_blank" class="w-10 h-10 rounded-full border border-neutral-700 flex items-center justify-center text-neutral-400 hover:border-[#A6E93A] hover:text-[#A6E93A] transition-all"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                <a href="https://www.facebook.com/share/17XMiBaxXc/" target="_blank" class="w-10 h-10 rounded-full border border-neutral-700 flex items-center justify-center text-neutral-400 hover:border-[#A6E93A] hover:text-[#A6E93A] transition-all"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+                <a href="https://www.tiktok.com/@natureinbox0?_r=1&_t=ZS-95dXJFKhp83" target="_blank" class="w-10 h-10 rounded-full border border-neutral-700 flex items-center justify-center text-neutral-400 hover:border-[#A6E93A] hover:text-[#A6E93A] transition-all"><i data-lucide="music" class="w-4 h-4"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 md:pt-48 pb-20 md:pb-32 overflow-hidden">
+        <div class="absolute top-20 right-0 w-64 h-64 bg-[#A6E93A] rounded-full blur-[100px] opacity-20 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-20 w-48 h-48 bg-[#A6E93A] rounded-full blur-[120px] opacity-10 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-[30px] border border-[#A6E93A]/30 bg-[#A6E93A]/10 mb-8">
+                        <span class="w-2 h-2 rounded-full neon-bg animate-pulse"></span>
+                        <span class="text-xs font-semibold uppercase tracking-widest neon-text">Now Taking Orders</span>
+                    </div>
+
+                    <h1 class="text-4xl md:text-6xl lg:text-7xl font-medium leading-none tracking-tight uppercase mb-6">
+                        Grow Your<br>
+                        <span class="gradient-text">Own Garden</span><br>
+                        With Us
+                    </h1>
+
+                    <p class="text-neutral-400 text-base md:text-lg font-light leading-relaxed max-w-lg mb-10">
+                        Premium customized seed boxes delivered to your doorstep. Hand-picked seeds, personalized boxes — nature's best, curated just for you. 🌱
+                    </p>
+
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#products" class="neon-bg text-black px-8 py-4 rounded-[30px] font-semibold text-base uppercase tracking-tight hover:bg-white transition-colors inline-flex items-center gap-2">
+                            Explore Boxes <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#contact" class="border border-neutral-700 text-white px-8 py-4 rounded-[30px] font-medium text-base uppercase tracking-tight hover:border-[#A6E93A] hover:text-[#A6E93A] transition-all inline-flex items-center gap-2">
+                            Custom Order
+                        </a>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-6 mt-12 pt-8 border-t border-neutral-800">
+                        <div>
+                            <p class="font-['Oswald'] text-2xl md:text-3xl neon-text">500+</p>
+                            <p class="text-neutral-500 text-xs uppercase tracking-wider mt-1">Seeds Variety</p>
+                        </div>
+                        <div>
+                            <p class="font-['Oswald'] text-2xl md:text-3xl neon-text">100%</p>
+                            <p class="text-neutral-500 text-xs uppercase tracking-wider mt-1">Organic</p>
+                        </div>
+                        <div>
+                            <p class="font-['Oswald'] text-2xl md:text-3xl neon-text">1K+</p>
+                            <p class="text-neutral-500 text-xs uppercase tracking-wider mt-1">Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="relative overflow-hidden rounded-[30px] group">
+                        <img src="https://picsum.photos/seed/natureinbox-hero3/700/500.jpg" alt="Nature In Box - Seed Collection" class="w-full h-[500px] object-cover grayscale group-hover:grayscale-0 transition-all duration-700 ease-in-out group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6">
+                            <p class="font-['Oswald'] text-lg uppercase tracking-wider">Curated With Love</p>
+                            <p class="text-neutral-400 text-sm mt-1">Each box tells a story of nature</p>
+                        </div>
+                    </div>
+                    <div class="absolute -top-4 -right-4 md:top-6 md:-right-6 neon-bg text-black p-4 rounded-[20px] float-animation pulse-glow-animation">
+                        <i data-lucide="sprout" class="w-8 h-8"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="border-y border-neutral-800 py-4 overflow-hidden">
+        <div class="marquee-track">
+            <div class="flex items-center gap-8 whitespace-nowrap px-4">
+                <span class="font-['Oswald'] text-2xl uppercase tracking-wider text-neutral-700">🌿 Vegetable Seeds</span>
+                <span class="neon-text">✦</span>
+                <span class="font-['Oswald'] text-2xl uppercase tracking-wider text-neutral-700">🌸 Flower Seeds</span>
+                <span class="neon-text">✦</span>
+                <span class="font-['Oswald'] text-2xl uppercase tracking-wider text-neutral-700">🌿 Herb Seeds</span>
+                <span class="neon-text">✦</span>
+                <span class="font-['Oswald'] text-2xl uppercase tracking-wider text-neutral-700">🌻 Custom Boxes</span>
+                <span class="neon-text">✦</span>
+                <span class="font-['Oswald'] text-2xl uppercase tracking-wider text-neutral-700">🌱 Organic Seeds</span>
+                <span class="neon-text">✦</span>
+                <span class="font-['Oswald'] text-2xl uppercase tracking-wider text-neutral-700">🎁 Gift Boxes</span>
+                <span class="neon-text">✦</span>
+            </div>
+            <div class="flex items-center gap-8 whitespace-nowrap px-4">
+                <span class="font-['Oswald'] text-2xl uppercase tracking-wider text-neutral-700">🌿 Vegetable Seeds</span>
+                <span class="neon-text">✦</span>
+                <span class="font-['Oswald'] text-2xl uppercase tracking-wider text-neutral-700">🌸 Flower Seeds</span>
+                <span class="neon-text">✦</span>
+                <span class="font-['Oswald'] text-2xl uppercase tracking-wider text-neutral-700">🌿 Herb Seeds</span>
+                <span class="neon-text">✦</span>
+                <span class="font-['Oswald'] text-2xl uppercase tracking-wider text-neutral-700">🌻 Custom Boxes</span>
+                <span class="neon-text">✦</span>
+                <span class="font-['Oswald'] text-2xl uppercase tracking-wider text-neutral-700">🌱 Organic Seeds</span>
+                <span class="neon-text">✦</span>
+                <span class="font-['Oswald'] text-2xl uppercase tracking-wider text-neutral-700">🎁 Gift Boxes</span>
+                <span class="neon-text">✦</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <section id="products" class="py-24 relative">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#A6E93A] rounded-full blur-[150px] opacity-[0.03] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-[30px] border border-[#A6E93A]/30 bg-[#A6E93A]/10 mb-6">
+                    <span class="text-xs font-semibold uppercase tracking-widest neon-text">Our Collection</span>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-medium tracking-tight uppercase">
+                    Seed Box <span class="gradient-text">Collections</span>
+                </h2>
+                <p class="text-neutral-400 text-base md:text-lg font-light mt-4 max-w-2xl mx-auto">
+                    Choose from our curated collections or customize your own box with the seeds you love.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Vegetable Box -->
+                <div class="product-card group relative rounded-[30px] overflow-hidden border border-neutral-800 bg-[#111] card-glow transition-all duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://picsum.photos/seed/veggie-garden-fresh/500/400.jpg" alt="Vegetable Seed Box" class="product-image w-full h-64 object-cover transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full bg-[#A6E93A]/10 text-[#A6E93A] text-xs font-semibold uppercase tracking-wider">Popular</span>
+                        </div>
+                        <h3 class="text-xl font-medium tracking-tight uppercase mb-3">Vegetable Box</h3>
+                        <p class="text-neutral-400 text-sm font-light leading-relaxed mb-4">Everything you need for your kitchen garden. Fresh vegetables from your own backyard!</p>
+                        <div class="flex flex-wrap gap-1 mb-5">
+                            <span class="seed-tag">🍅 Tomato</span>
+                            <span class="seed-tag">🌶️ Chili</span>
+                            <span class="seed-tag">🫑 Capsicum</span>
+                            <span class="seed-tag">🥬 Spinach</span>
+                            <span class="seed-tag">🥕 Carrot</span>
+                            <span class="seed-tag">🥒 Cucumber</span>
+                            <span class="seed-tag">🌿 Okra</span>
+                            <span class="seed-tag">🫛 Bitter Gourd</span>
+                        </div>
+                        <button onclick="orderViaInstagram('Vegetable Box')" class="w-full neon-bg text-black px-5 py-3 rounded-[30px] font-semibold text-sm uppercase tracking-tight hover:bg-white transition-colors">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Flower Box -->
+                <div class="product-card group relative rounded-[30px] overflow-hidden border border-neutral-800 bg-[#111] card-glow transition-all duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://picsum.photos/seed/flower-bloom-garden/500/400.jpg" alt="Flower Seed Box" class="product-image w-full h-64 object-cover transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full bg-[#A6E93A]/10 text-[#A6E93A] text-xs font-semibold uppercase tracking-wider">Bestseller</span>
+                        </div>
+                        <h3 class="text-xl font-medium tracking-tight uppercase mb-3">Flower Box</h3>
+                        <p class="text-neutral-400 text-sm font-light leading-relaxed mb-4">Bring vibrant colors to your garden with our premium flower seed collection!</p>
+                        <div class="flex flex-wrap gap-1 mb-5">
+                            <span class="seed-tag">🌼 Marigold</span>
+                            <span class="seed-tag">🌻 Sunflower</span>
+                            <span class="seed-tag">🌹 Rose</span>
+                            <span class="seed-tag">🌸 Zinnia</span>
+                            <span class="seed-tag">💜 Petunia</span>
+                            <span class="seed-tag">🤍 Daisy</span>
+                            <span class="seed-tag">💗 Cosmos</span>
+                            <span class="seed-tag">🔵 Morning Glory</span>
+                        </div>
+                        <button onclick="orderViaInstagram('Flower Box')" class="w-full neon-bg text-black px-5 py-3 rounded-[30px] font-semibold text-sm uppercase tracking-tight hover:bg-white transition-colors">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Herb Box -->
+                <div class="product-card group relative rounded-[30px] overflow-hidden border border-neutral-800 bg-[#111] card-glow transition-all duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://picsum.photos/seed/herb-fresh-kitchen/500/400.jpg" alt="Herb Seed Box" class="product-image w-full h-64 object-cover transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full bg-[#A6E93A]/10 text-[#A6E93A] text-xs font-semibold uppercase tracking-wider">New</span>
+                        </div>
+                        <h3 class="text-xl font-medium tracking-tight uppercase mb-3">Herb Box</h3>
+                        <p class="text-neutral-400 text-sm font-light leading-relaxed mb-4">Fresh herbs at your fingertips. Perfect for cooking enthusiasts and health lovers!</p>
+                        <div class="flex flex-wrap gap-1 mb-5">
+                            <span class="seed-tag">🌿 Basil</span>
+                            <span class="seed-tag">🍃 Mint</span>
+                            <span class="seed-tag">🥗 Coriander</span>
+                            <span class="seed-tag">🌱 Parsley</span>
+                            <span class="seed-tag">🌲 Rosemary</span>
+                            <span class="seed-tag">🌿 Thyme</span>
+                            <span class="seed-tag">🥬 Dill</span>
+                            <span class="seed-tag">🍃 Sage</span>
+                        </div>
+                        <button onclick="orderViaInstagram('Herb Box')" class="w-full neon-bg text-black px-5 py-3 rounded-[30px] font-semibold text-sm uppercase tracking-tight hover:bg-white transition-colors">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Custom & Gift Boxes -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+                <!-- Custom Box -->
+                <div class="product-card group relative rounded-[30px] overflow-hidden border border-neutral-800 bg-[#111] card-glow transition-all duration-300">
+                    <div class="p-8 flex flex-col md:flex-row gap-6 items-center">
+                        <div class="w-40 h-40 rounded-[24px] overflow-hidden flex-shrink-0">
+                            <img src="https://picsum.photos/seed/custom-box-personal/300/300.jpg" alt="Custom Seed Box" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="px-3 py-1 rounded-full bg-[#A6E93A]/10 text-[#A6E93A] text-xs font-semibold uppercase tracking-wider">Customize</span>
+                                <span class="px-3 py-1 rounded-full bg-yellow-500/10 text-yellow-400 text-xs font-semibold uppercase tracking-wider">★ Featured</span>
+                            </div>
+                            <h3 class="text-xl font-medium tracking-tight uppercase mb-3">Build Your Own Box</h3>
+                            <p class="text-neutral-400 text-sm font-light leading-relaxed mb-4">Pick any seeds you want. Choose your combination and we'll create a personalized box just for you!</p>
+                            <div class="flex flex-wrap gap-1 mb-5">
+                                <span class="seed-tag">🎯 Your Choice</span>
+                                <span class="seed-tag">🔄 Any Mix</span>
+                                <span class="seed-tag">✨ Personalized</span>
+                                <span class="seed-tag">🏷️ Custom Label</span>
+                            </div>
+                            <button onclick="orderViaInstagram('Custom Box')" class="w-full neon-bg text-black px-5 py-3 rounded-[30px] font-semibold text-sm uppercase tracking-tight hover:bg-white transition-colors">Customize & Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gift Box -->
+                <div class="product-card group relative rounded-[30px] overflow-hidden border border-neutral-800 bg-[#111] card-glow transition-all duration-300">
+                    <div class="p-8 flex flex-col md:flex-row gap-6 items-center">
+                        <div class="w-40 h-40 rounded-[24px] overflow-hidden flex-shrink-0">
+                            <img src="https://picsum.photos/seed/gift-nature-wrap/300/300.jpg" alt="Gift Seed Box" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="px-3 py-1 rounded-full bg-[#A6E93A]/10 text-[#A6E93A] text-xs font-semibold uppercase tracking-wider">Gift</span>
+                            </div>
+                            <h3 class="text-xl font-medium tracking-tight uppercase mb-3">Gift Box</h3>
+                            <p class="text-neutral-400 text-sm font-light leading-relaxed mb-4">Surprise your loved ones with a beautiful seed box. Perfect for garden lovers & nature enthusiasts!</p>
+                            <div class="flex flex-wrap gap-1 mb-5">
+                                <span class="seed-tag">🎁 Premium Mix</span>
+                                <span class="seed-tag">🎀 Gift Wrapped</span>
+                                <span class="seed-tag">💌 Custom Message</span>
+                                <span class="seed-tag">🎉 Surprise</span>
+                            </div>
+                            <button onclick="orderViaInstagram('Gift Box')" class="w-full neon-bg text-black px-5 py-3 rounded-[30px] font-semibold text-sm uppercase tracking-tight hover:bg-white transition-colors">Gift Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-24 bg-[#090909]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-[30px] border border-[#A6E93A]/30 bg-[#A6E93A]/10 mb-6">
+                    <span class="text-xs font-semibold uppercase tracking-widest neon-text">Simple Process</span>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-medium tracking-tight uppercase">
+                    How It <span class="gradient-text">Works</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div class="w-20 h-20 mx-auto rounded-full neon-bg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="search" class="w-8 h-8 text-black"></i>
+                    </div>
+                    <div class="font-['Oswald'] text-5xl font-300 text-neutral-800 mb-2">01</div>
+                    <h3 class="text-lg font-medium tracking-tight uppercase mb-2">Choose Seeds</h3>
+                    <p class="text-neutral-400 text-sm font-light">Browse our collection and pick your favorite seeds</p>
+                </div>
+
+                <div class="text-center group">
+                    <div class="w-20 h-20 mx-auto rounded-full neon-bg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="box" class="w-8 h-8 text-black"></i>
+                    </div>
+                    <div class="font-['Oswald'] text-5xl font-300 text-neutral-800 mb-2">02</div>
+                    <h3 class="text-lg font-medium tracking-tight uppercase mb-2">Customize Box</h3>
+                    <p class="text-neutral-400 text-sm font-light">Personalize your box design and seed combination</p>
+                </div>
+
+                <div class="text-center group">
+                    <div class="w-20 h-20 mx-auto rounded-full neon-bg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="send" class="w-8 h-8 text-black"></i>
+                    </div>
+                    <div class="font-['Oswald'] text-5xl font-300 text-neutral-800 mb-2">03</div>
+                    <h3 class="text-lg font-medium tracking-tight uppercase mb-2">Place Order</h3>
+                    <p class="text-neutral-400 text-sm font-light">Order via Instagram, Facebook, TikTok or Email</p>
+                </div>
+
+                <div class="text-center group">
+                    <div class="w-20 h-20 mx-auto rounded-full neon-bg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="truck" class="w-8 h-8 text-black"></i>
+                    </div>
+                    <div class="font-['Oswald'] text-5xl font-300 text-neutral-800 mb-2">04</div>
+                    <h3 class="text-lg font-medium tracking-tight uppercase mb-2">Get Delivered</h3>
+                    <p class="text-neutral-400 text-sm font-light">We pack with love and deliver to your doorstep</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="overflow-hidden rounded-[30px]">
+                        <img src="https://picsum.photos/seed/about-nature-plant/600/500.jpg" alt="About Nature In Box" class="w-full h-[500px] object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out">
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 bg-[#111] border border-neutral-800 rounded-[24px] p-6 max-w-[240px]">
+                        <p class="font-['Oswald'] text-3xl neon-text">🌱</p>
+                        <p class="font-['Oswald'] text-lg uppercase tracking-tight mt-2">Nature Lover?</p>
+                        <p class="text-neutral-400 text-xs mt-1">We grow with you!</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-[30px] border border-[#A6E93A]/30 bg-[#A6E93A]/10 mb-6">
+                        <span class="text-xs font-semibold uppercase tracking-widest neon-text">Our Story</span>
+                    </div>
+                    <h2 class="text-3xl md:text-5xl font-medium tracking-tight uppercase mb-6">
+                        We Bring <span class="gradient-text">Nature</span> To Your Door
+                    </h2>
+                    <p class="text-neutral-400 text-base md:text-lg font-light leading-relaxed mb-6">
+                        Nature In Box was born from a simple idea — everyone deserves to experience the joy of growing their own plants. We carefully curate premium seed collections and present them in beautifully customized boxes.
+                    </p>
+                    <p class="text-neutral-400 text-base md:text-lg font-light leading-relaxed mb-8">
+                        Whether you're a seasoned gardener or just starting out, our seed boxes are designed to inspire and delight. Each seed is sourced for quality, and each box is packed with care. 🌿
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="p-4 rounded-[20px] bg-[#111] border border-neutral-800">
+                            <i data-lucide="shield-check" class="w-6 h-6 neon-text mb-2"></i>
+                            <p class="text-sm font-medium">Quality Seeds</p>
+                            <p class="text-neutral-500 text-xs mt-1">Tested & verified</p>
+                        </div>
+                        <div class="p-4 rounded-[20px] bg-[#111] border border-neutral-800">
+                            <i data-lucide="heart" class="w-6 h-6 neon-text mb-2"></i>
+                            <p class="text-sm font-medium">Packed With Love</p>
+                            <p class="text-neutral-500 text-xs mt-1">Every box is special</p>
+                        </div>
+                        <div class="p-4 rounded-[20px] bg-[#111] border border-neutral-800">
+                            <i data-lucide="recycle" class="w-6 h-6 neon-text mb-2"></i>
+                            <p class="text-sm font-medium">Eco-Friendly</p>
+                            <p class="text-neutral-500 text-xs mt-1">Sustainable packaging</p>
+                        </div>
+                        <div class="p-4 rounded-[20px] bg-[#111] border border-neutral-800">
+                            <i data-lucide="truck" class="w-6 h-6 neon-text mb-2"></i>
+                            <p class="text-sm font-medium">Fast Delivery</p>
+                            <p class="text-neutral-500 text-xs mt-1">All over Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 bg-[#090909]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-[30px] border border-[#A6E93A]/30 bg-[#A6E93A]/10 mb-6">
+                    <span class="text-xs font-semibold uppercase tracking-widest neon-text">Reviews</span>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-medium tracking-tight uppercase">
+                    What Our <span class="gradient-text">Customers Say</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-[#111] border border-neutral-800 rounded-[30px] p-8 card-glow transition-all duration-300">
+                    <div class="flex gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                    </div>
+                    <p class="text-neutral-300 text-sm font-light leading-relaxed mb-6">"Best seed boxes I've ever ordered! The packaging was beautiful and all seeds sprouted perfectly. Already ordered my second box! 🌻"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-neutral-800 flex items-center justify-center">
+                            <span class="font-semibold text-sm neon-text">A</span>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium">Ayesha Khan</p>
+                            <p class="text-neutral-500 text-xs">Lahore</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#111] border border-neutral-800 rounded-[30px] p-8 card-glow transition-all duration-300">
+                    <div class="flex gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                    </div>
+                    <p class="text-neutral-300 text-sm font-light leading-relaxed mb-6">"Gifted the flower box to my mother and she absolutely loved it! The custom message inside was a beautiful touch. Highly recommend! 💚"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-neutral-800 flex items-center justify-center">
+                            <span class="font-semibold text-sm neon-text">U</span>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium">Usman Ali</p>
+                            <p class="text-neutral-500 text-xs">Karachi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#111] border border-neutral-800 rounded-[30px] p-8 card-glow transition-all duration-300">
+                    <div class="flex gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#A6E93A] text-[#A6E93A]"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-neutral-600"></i>
+                    </div>
+                    <p class="text-neutral-300 text-sm font-light leading-relaxed mb-6">"The herb box is amazing! Fresh basil and mint in my balcony now. Delivery was quick and the seeds quality is top notch. Will order again! 🌿"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-neutral-800 flex items-center justify-center">
+                            <span class="font-semibold text-sm neon-text">S</span>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium">Sara Ahmed</p>
+                            <p class="text-neutral-500 text-xs">Islamabad</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media / Order Section -->
+    <section id="contact" class="py-24 relative">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[#A6E93A] rounded-full blur-[150px] opacity-5 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-[30px] border border-[#A6E93A]/30 bg-[#A6E93A]/10 mb-6">
+                    <span class="text-xs font-semibold uppercase tracking-widest neon-text">Get In Touch</span>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-medium tracking-tight uppercase">
+                    Order Via <span class="gradient-text">Social Media</span>
+                </h2>
+                <p class="text-neutral-400 text-base md:text-lg font-light mt-4 max-w-2xl mx-auto">
+                    You can place your order through any of our social media platforms. Just DM us and we'll get back to you ASAP!
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/natureinbox_?igsh=MTNwZWN3cXBhdmJ1MQ==" target="_blank" class="social-card group relative rounded-[30px] border border-neutral-800 bg-[#111] p-8 text-center transition-all duration-300 hover:shadow-[0_0_30px_rgba(166,233,58,0.08)]">
+                    <div class="w-16 h-16 mx-auto rounded-full border border-neutral-700 flex items-center justify-center mb-6 group-hover:border-[#A6E93A] transition-colors">
+                        <i data-lucide="instagram" class="w-7 h-7 text-neutral-400 group-hover:text-[#A6E93A] transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-medium tracking-tight uppercase mb-2">Instagram</h3>
+                    <p class="text-neutral-400 text-sm font-light mb-4">DM us on Instagram for quick orders & updates</p>
+                    <span class="neon-text text-sm font-semibold uppercase tracking-wider group-hover:underline">@natureinbox_</span>
+                    <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 neon-bg group-hover:w-full transition-all duration-300"></div>
+                </a>
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/share/17XMiBaxXc/" target="_blank" class="social-card group relative rounded-[30px] border border-neutral-800 bg-[#111] p-8 text-center transition-all duration-300 hover:shadow-[0_0_30px_rgba(166,233,58,0.08)]">
+                    <div class="w-16 h-16 mx-auto rounded-full border border-neutral-700 flex items-center justify-center mb-6 group-hover:border-[#A6E93A] transition-colors">
+                        <i data-lucide="facebook" class="w-7 h-7 text-neutral-400 group-hover:text-[#A6E93A] transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-medium tracking-tight uppercase mb-2">Facebook</h3>
+                    <p class="text-neutral-400 text-sm font-light mb-4">Message us on Facebook for orders & inquiries</p>
+                    <span class="neon-text text-sm font-semibold uppercase tracking-wider group-hover:underline">Nature In Box</span>
+                    <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 neon-bg group-hover:w-full transition-all duration-300"></div>
+                </a>
+
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@natureinbox0?_r=1&_t=ZS-95dXJFKhp83" target="_blank" class="social-card group relative rounded-[30px] border border-neutral-800 bg-[#111] p-8 text-center transition-all duration-300 hover:shadow-[0_0_30px_rgba(166,233,58,0.08)]">
+                    <div class="w-16 h-16 mx-auto rounded-full border border-neutral-700 flex items-center justify-center mb-6 group-hover:border-[#A6E93A] transition-colors">
+                        <i data-lucide="music" class="w-7 h-7 text-neutral-400 group-hover:text-[#A6E93A] transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-medium tracking-tight uppercase mb-2">TikTok</h3>
+                    <p class="text-neutral-400 text-sm font-light mb-4">Watch our unboxing videos & DM to order</p>
+                    <span class="neon-text text-sm font-semibold uppercase tracking-wider group-hover:underline">@natureinbox0</span>
+                    <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 neon-bg group-hover:w-full transition-all duration-300"></div>
+                </a>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div>
+                    <h3 class="text-2xl md:text-3xl font-medium tracking-tight uppercase mb-6">Or Send Us A <span class="neon-text">Message</span></h3>
+                    <p class="text-neutral-400 text-base font-light leading-relaxed mb-8">
+                        Fill out the form and we'll get back to you within 24 hours. You can also email us directly at <a href="mailto:natureinboxbusiness@gmail.com" class="neon-text hover:underline">natureinboxbusiness@gmail.com</a>
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 p-4 rounded-[20px] bg-[#111] border border-neutral-800">
+                            <div class="w-12 h-12 rounded-full neon-bg flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="mail" class="w-5 h-5 text-black"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium">Email</p>
+                                <a href="mailto:natureinboxbusiness@gmail.com" class="text-neutral-400 text-sm hover:text-[#A6E93A] transition-colors">natureinboxbusiness@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 rounded-[20px] bg-[#111] border border-neutral-800">
+                            <div class="w-12 h-12 rounded-full neon-bg flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="message-circle" class="w-5 h-5 text-black"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium">WhatsApp</p>
+                                <p class="text-neutral-400 text-sm">DM on any platform for WhatsApp number</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 rounded-[20px] bg-[#111] border border-neutral-800">
+                            <div class="w-12 h-12 rounded-full neon-bg flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="clock" class="w-5 h-5 text-black"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium">Response Time</p>
+                                <p class="text-neutral-400 text-sm">Usually within 2-3 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <form id="contactForm" class="bg-[#111] border border-neutral-800 rounded-[30px] p-8 md:p-10">
+                        <div class="space-y-5">
+                            <div>
+                                <input type="text" id="name" placeholder="Your Name" required class="w-full bg-black border border-neutral-800 rounded-[20px] px-6 py-4 text-white placeholder-neutral-600 focus:border-[#A6E93A] outline-none transition-colors">
+                            </div>
+                            <div>
+                                <input type="email" id="email" placeholder="Your Email" required class="w-full bg-black border border-neutral-800 rounded-[20px] px-6 py-4 text-white placeholder-neutral-600 focus:border-[#A6E93A] outline-none transition-colors">
+                            </div>
+                            <div>
+                                <select id="boxType" class="w-full bg-black border border-neutral-800 rounded-[20px] px-6 py-4 text-neutral-400 focus:border-[#A6E93A] outline-none transition-colors appearance-none cursor-pointer">
+                                    <option value="" disabled selected>Select Box Type</option>
+                                    <option value="Vegetable Box">🥬 Vegetable Box</option>
+                                    <option value="Flower Box">🌸 Flower Box</option>
+                                    <option value="Herb Box">🌿 Herb Box</option>
+                                    <option value="Custom Box">🎁 Build Your Own Box</option>
+                                    <option value="Gift Box">💝 Gift Box</option>
+                                </select>
+                            </div>
+                            <div>
+                                <textarea id="message" rows="4" placeholder="Your Message / Custom Requirements" class="w-full bg-black border border-neutral-800 rounded-[20px] px-6 py-4 text-white placeholder-neutral-600 focus:border-[#A6E93A] outline-none transition-colors resize-none"></textarea>
+                            </div>
+                            <button type="submit" class="w-full neon-bg text-black py-4 rounded-[30px] font-semibold text-base uppercase tracking-tight hover:bg-white transition-colors">
+                                Send Message 🌱
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 bg-[#090909]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="relative rounded-[30px] overflow-hidden p-8 md:p-16 text-center" style="background: linear-gradient(135deg, #0a0a0a, #1a1a1a);">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-[#A6E93A] rounded-full blur-[120px] opacity-20 pointer-events-none"></div>
+                <div class="absolute bottom-0 left-0 w-48 h-48 bg-[#A6E93A] rounded-full blur-[100px] opacity-10 pointer-events-none"></div>
+
+                <div class="relative z-10">
+                    <!-- Logo in CTA -->
+                    <img src="https://z-cdn-media.chatglm.cn/files/56f3ccde-8aad-46f9-8c41-1836b789a7d3.jpeg?auth_key=1876505498-a0d0b3773591424087f6de59d747a01b-0-f85a0aaebd354f1b76bfc9f510443a62" alt="Nature In Box" class="h-20 w-auto rounded-2xl mx-auto mb-8">
+
+                    <h2 class="text-3xl md:text-5xl lg:text-6xl font-medium tracking-tight uppercase mb-6">
+                        Ready To <span class="gradient-text">Grow?</span>
+                    </h2>
+                    <p class="text-neutral-400 text-base md:text-lg font-light max-w-xl mx-auto mb-10">
+                        Start your gardening journey today with Nature In Box. Order now and watch your garden bloom! 🌱🌸
+                    </p>
+                    <div class="flex flex-wrap justify-center gap-4">
+                        <a href="https://www.instagram.com/natureinbox_?igsh=MTNwZWN3cXBhdmJ1MQ==" target="_blank" class="neon-bg text-black px-8 py-4 rounded-[30px] font-semibold text-base uppercase tracking-tight hover:bg-white transition-colors inline-flex items-center gap-2">
+                            <i data-lucide="instagram" class="w-5 h-5"></i> Order on Instagram
+                        </a>
+                        <a href="https://www.facebook.com/share/17XMiBaxXc/" target="_blank" class="border border-neutral-700 text-white px-8 py-4 rounded-[30px] font-medium text-base uppercase tracking-tight hover:border-[#A6E93A] hover:text-[#A6E93A] transition-all inline-flex items-center gap-2">
+                            <i data-lucide="facebook" class="w-5 h-5"></i> Order on Facebook
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-16 pb-8 border-t border-neutral-800">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+                <div class="col-span-2 md:col-span-1">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="https://z-cdn-media.chatglm.cn/files/56f3ccde-8aad-46f9-8c41-1836b789a7d3.jpeg?auth_key=1876505498-a0d0b3773591424087f6de59d747a01b-0-f85a0aaebd354f1b76bfc9f510443a62" alt="Nature In Box Logo" class="h-12 w-auto rounded-lg object-contain">
+                    </div>
+                    <p class="text-neutral-500 text-sm font-light leading-relaxed mb-6">Premium customized seed boxes delivered to your doorstep. Grow your own garden with love. 🌱</p>
+                    <div class="flex gap-3">
+                        <a href="https://www.instagram.com/natureinbox_?igsh=MTNwZWN3cXBhdmJ1MQ==" target="_blank" class="w-10 h-10 rounded-full border border-neutral-800 flex items-center justify-center text-neutral-500 hover:border-[#A6E93A] hover:text-[#A6E93A] transition-all"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                        <a href="https://www.facebook.com/share/17XMiBaxXc/" target="_blank" class="w-10 h-10 rounded-full border border-neutral-800 flex items-center justify-center text-neutral-500 hover:border-[#A6E93A] hover:text-[#A6E93A] transition-all"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+                        <a href="https://www.tiktok.com/@natureinbox0?_r=1&_t=ZS-95dXJFKhp83" target="_blank" class="w-10 h-10 rounded-full border border-neutral-800 flex items-center justify-center text-neutral-500 hover:border-[#A6E93A] hover:text-[#A6E93A] transition-all"><i data-lucide="music" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-['Oswald'] text-sm uppercase tracking-wider mb-4 neon-text">Products</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#products" class="text-neutral-500 text-sm hover:text-[#A6E93A] transition-colors">Vegetable Box</a></li>
+                        <li><a href="#products" class="text-neutral-500 text-sm hover:text-[#A6E93A] transition-colors">Flower Box</a></li>
+                        <li><a href="#products" class="text-neutral-500 text-sm hover:text-[#A6E93A] transition-colors">Herb Box</a></li>
+                        <li><a href="#products" class="text-neutral-500 text-sm hover:text-[#A6E93A] transition-colors">Custom Box</a></li>
+                        <li><a href="#products" class="text-neutral-500 text-sm hover:text-[#A6E93A] transition-colors">Gift Box</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-['Oswald'] text-sm uppercase tracking-wider mb-4 neon-text">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-neutral-500 text-sm hover:text-[#A6E93A] transition-colors">Home</a></li>
+                        <li><a href="#about" class="text-neutral-500 text-sm hover:text-[#A6E93A] transition-colors">About Us</a></li>
+                        <li><a href="#how-it-works" class="text-neutral-500 text-sm hover:text-[#A6E93A] transition-colors">How It Works</a></li>
+                        <li><a href="#contact" class="text-neutral-500 text-sm hover:text-[#A6E93A] transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-['Oswald'] text-sm uppercase tracking-wider mb-4 neon-text">Contact</h4>
+                    <ul class="space-y-3">
+                        <li><a href="mailto:natureinboxbusiness@gmail.com" class="text-neutral-500 text-sm hover:text-[#A6E93A] transition-colors break-all">natureinboxbusiness<br>@gmail.com</a></li>
+                        <li><a href="https://www.instagram.com/natureinbox_?igsh=MTNwZWN3cXBhdmJ1MQ==" target="_blank" class="text-neutral-500 text-sm hover:text-[#A6E93A] transition-colors">@natureinbox_</a></li>
+                        <li><a href="https://www.tiktok.com/@natureinbox0" target="_blank" class="text-neutral-500 text-sm hover:text-[#A6E93A] transition-colors">@natureinbox0</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-neutral-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-neutral-600 text-xs">© 2025 Nature In Box. All rights reserved. 🌿</p>
+                <p class="text-neutral-600 text-xs">Made with 💚 for nature lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i data-lucide="check-circle" class="w-5 h-5 neon-text"></i>
+        <span id="toastMessage" class="text-sm"></span>
+    </div>
+
+    <!-- Floating Order Button -->
+    <a href="https://www.instagram.com/natureinbox_?igsh=MTNwZWN3cXBhdmJ1MQ==" target="_blank" class="fixed bottom-6 left-6 z-40 w-14 h-14 rounded-full neon-bg flex items-center justify-center shadow-lg hover:scale-110 transition-transform pulse-glow-animation" title="Order Now on Instagram">
+        <i data-lucide="message-circle" class="w-6 h-6 text-black"></i>
+    </a>
+
+    <script>
+        lucide.createIcons();
+
+        // Mobile Menu
+        const menuBtn = document.getElementById('menuBtn');
+        const closeMenuBtn = document.getElementById('closeMenu');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => mobileMenu.classList.add('open'));
+        closeMenuBtn.addEventListener('click', () => mobileMenu.classList.remove('open'));
+        mobileLinks.forEach(link => link.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+        // Navbar scroll
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            navbar.style.borderBottom = window.scrollY > 50 ? '1px solid #262626' : 'none';
+        });
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+
+        // Toast
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toastMessage');
+            toastMessage.textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 3500);
+        }
+
+        // Contact Form
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            showToast('Opening Instagram DM to place your order... 🌱');
+            setTimeout(() => {
+                window.open('https://www.instagram.com/natureinbox_?igsh=MTNwZWN3cXBhdmJ1MQ==', '_blank');
+            }, 1500);
+        });
+
+        // Order via Instagram
+        function orderViaInstagram(boxName) {
+            showToast(`Opening Instagram for "${boxName}" order... 📦`);
+            setTimeout(() => {
+                window.open('https://www.instagram.com/natureinbox_?igsh=MTNwZWN3cXBhdmJ1MQ==', '_blank');
+            }, 1500);
+        }
+
+        // Scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(section);
+        });
+
+        document.getElementById('home').style.opacity = '1';
+        document.getElementById('home').style.transform = 'translateY(0)';
+    </script>
+</body>
+</html>
